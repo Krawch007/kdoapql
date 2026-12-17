@@ -1,5 +1,5 @@
 {
-  "maintenance": { "on": true, "message": "We are improving Socratic. Back very soon.", "until": "2026-12-17T17:03+00:00" },
+  "maintenance": { "on": false, "message": "", "until": "" },
   "notice": { "on": false, "id": "", "level": "info", "message": "" },
-  "update": { "required": "", "recommended": "", "message": "" }
+  "update": { "required": "9.9.9", "recommended": "", "message": "" }
 }
