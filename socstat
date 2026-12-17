@@ -1,5 +1,5 @@
 {
   "maintenance": { "on": false, "message": "", "until": "" },
-  "notice": { "on": false, "id": "", "level": "info", "message": "" },
+  "notice": { "on": true, "id": "n-20261217-161245", "level": "info", "message": "Test notice from GitHub" },
   "update": { "required": "", "recommended": "", "message": "" }
 }
