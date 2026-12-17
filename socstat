@@ -1,5 +1,5 @@
 {
   "maintenance": { "on": false, "message": "", "until": "" },
   "notice": { "on": false, "id": "", "level": "info", "message": "" },
-  "update": { "required": "9.9.9", "recommended": "", "message": "" }
+  "update": { "required": "", "recommended": "", "message": "" }
 }
