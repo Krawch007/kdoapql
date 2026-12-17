@@ -1,5 +1,5 @@
 {
-  "maintenance": { "on": false, "message": "", "until": "" },
-  "notice": { "on": true, "id": "n-20261217-161245", "level": "info", "message": "Test notice from GitHub" },
+  "maintenance": { "on": true, "message": "We are improving Socratic. Back very soon.", "until": "2026-12-17T17:03+00:00" },
+  "notice": { "on": false, "id": "", "level": "info", "message": "" },
   "update": { "required": "", "recommended": "", "message": "" }
 }
